@@ -12,7 +12,7 @@ import sys
 import platform
 import gc  
 
-PHONE_NUMBER = "6378004981"  # <-- Put the target phone number here
+PHONE_NUMBER = "1234567890"  # <-- Put the target phone number here
 BATCH_SIZE = 4              
 NUMBER_OF_BATCHES = 1        
 MAX_CONCURRENT_BROWSERS = 2 
